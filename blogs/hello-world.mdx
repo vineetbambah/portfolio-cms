@@ -4,10 +4,10 @@ description: Why I'm writing technical posts with companion videos.
 date: 2026-12-06
 youtubeId: dQw4w9WgXcQ
 tags: [meta]
-draft: false
+citation: true
 ---
 
-Every post can have a video (set `youtubeId` above). The written post goes deeper.
+Every post can have a video (set `youtubeId` above). The written post goes deeper.[^why]
 
 ## Code is highlighted
 
@@ -17,6 +17,15 @@ export function add(a: number, b: number) {
 }
 ```
 
-## A clip mid-post (only in .mdx files)
+## A clip mid-post
+
+Only in `.mdx` files:
 
 <YouTube id="dQw4w9WgXcQ" start="42" />
+
+## Footnotes and captions
+
+Footnotes collect at the bottom. Images with a title get a caption:
+`![diagram](images/diagram.png "Figure 1: what the caption says")`
+
+[^why]: Writing the post first also gives me the script for the video.

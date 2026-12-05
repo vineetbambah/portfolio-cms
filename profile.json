@@ -1,11 +1,19 @@
 {
   "name": "vineet bambah",
+  "tagline": "Software engineer. I build things, then write and film how they work.",
   "githubUser": "vineetbambah",
   "learning": "Currently learning: <edit this line in portfolio-cms/profile.json>",
+  "learningUpdated": "2026-12-06",
   "email": "neozvbambah@gmail.com",
   "socials": [
+    { "label": "GitHub", "url": "https://www.github.com/vineetbambah/" },
     { "label": "X", "url": "https://x.com/vineetbambah" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/vineetbambah/" },
-    { "label": "GitHub", "url": "https://www.github.com/vineetbambah/" }
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/vineetbambah/" }
+  ],
+  "stickers": [
+    { "text": "hello 👋" },
+    { "text": "</> open source", "bg": "#1c1917" },
+    { "text": "ship it 🚀", "bg": "#2f6fed" },
+    { "text": "placeholder", "bg": "#fde047", "fg": "#1c1917" }
   ]
 }
