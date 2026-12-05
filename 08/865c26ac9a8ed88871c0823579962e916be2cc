@@ -1,0 +1,23 @@
+blogs/hello-world.mdx
+  s_c70fb5063b2bd6::t_268211eb7eca9f 1-22
+profile.json
+  s_c70fb5063b2bd6::t_5f57996cea9415 1-11
+README.md
+  s_c70fb5063b2bd6::t_aa78a8b5cfbc14 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "08865c26ac9a8ed88871c0823579962e916be2cc",
+  "prompts": {},
+  "sessions": {
+    "s_c70fb5063b2bd6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92b29831-4276-4e19-84ff-08be25a9b5d9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Vineet Bambah <vbambah@entnt.in>"
+    }
+  }
+}
