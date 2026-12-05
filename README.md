@@ -10,7 +10,7 @@ Content for vineetbambah.com. The site reads this repo and picks up changes with
 | `githubUser` | photo = this GitHub account's avatar |
 | `learning`, `learningUpdated` | the live "currently learning" line; `learningUpdated` (YYYY-MM-DD) shows as "updated N days ago" |
 | `email`, `socials` | icon row in the header; labels `GitHub`, `X`, `LinkedIn` get icons |
-| `stickers` | draggable stickers: `{ "text": "...", "bg": "#hex", "fg": "#hex" }` (bg defaults to the site accent) |
+| `stickers` | draggable stickers. Illustrated: `{ "text": "label", "icon": "coffee" }` with icon `nitj`, `coffee`, `football` or `mtb`. Text pill: `{ "text": "...", "bg": "#hex", "fg": "#hex" }` (bg defaults to the site accent) |
 
 ## blogs/
 
@@ -38,5 +38,5 @@ draft: true                  # optional: hides the post
 
 Use one style everywhere so posts and video thumbnails are recognisably yours:
 draw diagrams in [Excalidraw](https://excalidraw.com) with the hand-drawn font, ink `#1c1917` strokes,
-and the site accent `#e2531f` for the one thing the reader should look at. Export as SVG with a
+and the site accent green `#1f7a4d` for the one thing the reader should look at. Export as SVG with a
 transparent background into `blogs/images/`, so it works in light and dark mode.
